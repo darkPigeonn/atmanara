@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jurnal Atmanara | Catatan Retret, Jeda, dan Ruang Aman</title>
+    <meta name="description" content="Baca tulisan Atmanara tentang retret hening, jeda di tengah kerja, dan cara merancang ruang aman bagi komunitas, sekolah, serta institusi.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://atmanara.id/blog/">
+    <link rel="alternate" type="application/rss+xml" title="Jurnal Atmanara" href="https://atmanara.id/feed.xml">
+    <link rel="icon" href="../assets/logo-mark.png" type="image/png">
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Jurnal Atmanara">
+    <meta property="og:description" content="Catatan retret, jeda, dan pendampingan jiwa.">
+    <meta property="og:url" content="https://atmanara.id/blog/">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Jurnal Atmanara",
+      "url": "https://atmanara.id/blog/",
+      "inLanguage": "id-ID",
+      "description": "Catatan retret, jeda, dan pendampingan jiwa dari Atmanara.",
+      "publisher": {"@type": "Organization", "name": "Atmanara", "url": "https://atmanara.id/"}
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F3F8FB',
+                        sandDark: '#E4F0F6',
+                        sage: '#5EC4DC',
+                        sageDark: '#309CC0',
+                        forest: '#185484',
+                        clay: '#E85C5C',
+                        clayDark: '#D44545',
+                        earth: '#2F4E68',
+                        sun: '#F0A818',
+                        leaf: '#30B448'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Lora', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="bg-sand text-earth font-sans antialiased selection:bg-sage selection:text-white grain-overlay">
+    <header class="sticky top-0 z-40 bg-sand/90 backdrop-blur-md border-b border-earth/15">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 h-24 flex items-center justify-between">
+            <a href="/" class="flex items-center shrink-0">
+                <img src="../assets/logo-atmanara.png" alt="Atma Nara" width="280" height="125" class="h-11 sm:h-14 w-auto">
+            </a>
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-earth/80" aria-label="Menu utama">
+                <a href="/#beranda" class="hover:text-forest">Beranda</a>
+                <a href="/#program" class="hover:text-forest">Program</a>
+                <a href="/blog/" class="text-forest">Jurnal</a>
+                <a href="/#kontak" class="hover:text-forest">Kontak</a>
+            </nav>
+            <a href="/#kontak" class="hidden md:inline-flex bg-forest text-sand px-6 py-3 rounded-full font-medium text-sm">Mulai Perjalanan</a>
+            <button id="menu-btn" class="md:hidden text-forest text-xl p-2" aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-sand border-b border-earth/15 px-6 py-6 space-y-4 font-medium">
+            <a href="/#beranda" class="block mobile-link">Beranda</a>
+            <a href="/blog/" class="block mobile-link">Jurnal</a>
+            <a href="/#kontak" class="block mobile-link">Kontak</a>
+        </div>
+    </header>
+
+    <main class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <nav class="text-xs text-earth/60 mb-8" aria-label="Breadcrumb">
+                <a href="/" class="hover:text-forest">Beranda</a> / <span class="text-forest">Jurnal</span>
+            </nav>
+            <div class="max-w-3xl mb-8">
+                <span class="text-xs font-semibold tracking-widest uppercase text-clay">Jurnal Atmanara</span>
+                <h1 class="font-serif text-4xl sm:text-5xl text-forest mt-3 mb-4">Ruang baca yang pelan, jernih, dan ramah jiwa</h1>
+                <p class="text-earth/80 font-light leading-relaxed">Tulisan di sini membantu Google memahami Atmanara, dan membantu pembaca menemukan bahasa untuk kelelahan, kerinduan, serta harapan mereka.</p>
+            </div>
+
+            <div class="flex flex-col gap-3 mb-12">
+                <label class="sr-only" for="cari">Cari tulisan</label>
+                <input id="cari" type="search" placeholder="Cari judul atau kata kunci..." class="w-full bg-sandDark/50 px-4 py-3 rounded-2xl border border-earth/20 focus:outline-none focus:border-forest text-sm">
+                <div class="flex gap-2 flex-wrap" role="group" aria-label="Filter kategori">
+                    <button data-filter="semua" class="filter-btn bg-forest text-sand px-4 py-3 rounded-full text-xs font-semibold uppercase tracking-wider">Semua</button>
+                    <button data-filter="retret" class="filter-btn bg-sandDark text-forest px-4 py-3 rounded-full text-xs font-semibold uppercase tracking-wider">Retret</button>
+                    <button data-filter="jeda" class="filter-btn bg-sandDark text-forest px-4 py-3 rounded-full text-xs font-semibold uppercase tracking-wider">Jeda</button>
+                    <button data-filter="komunitas" class="filter-btn bg-sandDark text-forest px-4 py-3 rounded-full text-xs font-semibold uppercase tracking-wider">Komunitas</button>
+                </div>
+            </div>
+
+            <div id="daftar-artikel" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="post-card rounded-3xl border border-earth/15 bg-sandDark/40 p-7 flex flex-col" data-category="retret" data-search="retret hening jiwa keheningan burnout selasar diri">
+                    <span class="text-[10px] uppercase tracking-widest text-sage font-semibold">Retret</span>
+                    <h2 class="font-serif text-2xl text-forest mt-3 mb-3"><a href="/blog/retret-hening-untuk-jiwa" class="hover:text-clay">Apa itu retret hening, dan mengapa jiwa membutuhkannya</a></h2>
+                    <p class="text-sm text-earth/80 font-light flex-1">Retret hening bukan pelarian dari hidup, melainkan ruang aman untuk mendengar kembali suara diri di tengah kelelahan modern.</p>
+                    <p class="text-xs text-earth/50 mt-5">20 Oktober 2026 · Noel · 7 menit</p>
+                </article>
+                <article class="post-card rounded-3xl border border-earth/15 bg-sandDark/40 p-7 flex flex-col" data-category="jeda" data-search="jeda kerja profesional guru stres istirahat">
+                    <span class="text-[10px] uppercase tracking-widest text-clay font-semibold">Jeda</span>
+                    <h2 class="font-serif text-2xl text-forest mt-3 mb-3"><a href="/blog/jeda-sejenak-di-tengah-kerja" class="hover:text-clay">Jeda sejenak di tengah kerja: cara merancang istirahat yang menyembuhkan</a></h2>
+                    <p class="text-sm text-earth/80 font-light flex-1">Libur semata belum tentu memulihkan. Jeda yang dirancang dengan sadar membantu profesional, guru, dan tim kerja kembali jernih.</p>
+                    <p class="text-xs text-earth/50 mt-5">14 Oktober 2026 · Arin · 6 menit</p>
+                </article>
+                <article class="post-card rounded-3xl border border-earth/15 bg-sandDark/40 p-7 flex flex-col" data-category="komunitas" data-search="ruang aman komunitas sekolah institusi konfidensial">
+                    <span class="text-[10px] uppercase tracking-widest text-forest font-semibold">Komunitas</span>
+                    <h2 class="font-serif text-2xl text-forest mt-3 mb-3"><a href="/blog/merancang-ruang-aman-komunitas" class="hover:text-clay">Merancang ruang aman dalam komunitas, sekolah, dan institusi</a></h2>
+                    <p class="text-sm text-earth/80 font-light flex-1">Ruang aman tidak muncul dari slogan. Ia dibangun dari kehadiran, kerahasiaan, dan ritme yang menghormati setiap orang.</p>
+                    <p class="text-xs text-earth/50 mt-5">6 Oktober 2026 · Arin · 8 menit</p>
+                </article>
+            </div>
+            <p id="kosong" class="hidden text-center text-earth/60 mt-12">Tidak ada tulisan yang cocok. Coba kata lain atau pilih kategori Semua.</p>
+        </div>
+    </main>
+
+    <footer class="bg-forest text-sand py-12">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 text-sm text-sand/70 flex flex-col sm:flex-row justify-between gap-4">
+            <p>© 2026 Atmanara.</p>
+            <a class="underline" href="/">Kembali ke beranda</a>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../assets/site.js"></script>
+    <script>
+        const list = document.getElementById("daftar-artikel");
+        let cards = [...document.querySelectorAll(".post-card")];
+        const search = document.getElementById("cari");
+        const empty = document.getElementById("kosong");
+        const buttons = document.querySelectorAll(".filter-btn");
+        let category = "semua";
+
+        const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+        const formatDate = (value) => new Date(`${value}T00:00:00`).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+        const renderPost = (post) => {
+            const slug = String(post.slug ?? "");
+            if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) return "";
+            const categoryName = escapeHtml(post.category || "Retret");
+            const categoryValue = categoryName.toLowerCase();
+            return `<article class="post-card rounded-3xl border border-earth/15 bg-sandDark/40 p-7 flex flex-col" data-category="${categoryValue}" data-search="${escapeHtml(`${slug} ${post.title} ${post.excerpt}`.toLowerCase())}">
+                <span class="text-[10px] uppercase tracking-widest text-sage font-semibold">${categoryName}</span>
+                <h2 class="font-serif text-2xl text-forest mt-3 mb-3"><a href="/blog/${slug}" class="hover:text-clay">${escapeHtml(post.title)}</a></h2>
+                <p class="text-sm text-earth/80 font-light flex-1">${escapeHtml(post.excerpt)}</p>
+                <p class="text-xs text-earth/50 mt-5">${formatDate(post.date)} · ${escapeHtml(post.author || "Atmanara")} · ${escapeHtml(post.read_time || "5 menit")}</p>
+            </article>`;
+        };
+
+        if (window.supabase && location.protocol === "https:") {
+            try {
+                const client = window.supabase.createClient("https://loigvzhkogqmtlmkapkl.supabase.co", "sb_publishable_cbCRQZ6yCuceaLYi3DwvQA_IqYuEDIH");
+                const { data, error } = await client.from("posts").select("slug,title,excerpt,date,author,category,read_time").eq("published", true).order("date", { ascending: false });
+                if (!error && data?.length) {
+                    const remoteSlugs = new Set(data.map((post) => post.slug));
+                    const staticCards = cards.filter((card) => !remoteSlugs.has(card.querySelector("a")?.getAttribute("href")?.split("/").pop()));
+                    list.innerHTML = data.map(renderPost).join("") + staticCards.map((card) => card.outerHTML).join("");
+                    cards = [...list.querySelectorAll(".post-card")];
+                }
+            } catch (error) {
+                console.error("Tidak dapat memuat artikel terbaru.", error);
+            }
+        }
+
+        function apply() {
+            const q = (search.value || "").toLowerCase();
+            let shown = 0;
+            cards.forEach((card) => {
+                const matchCat = category === "semua" || card.dataset.category === category;
+                const matchQ = !q || card.dataset.search.includes(q) || card.textContent.toLowerCase().includes(q);
+                const visible = matchCat && matchQ;
+                card.classList.toggle("hidden", !visible);
+                if (visible) shown += 1;
+            });
+            empty.classList.toggle("hidden", shown !== 0);
+        }
+
+        search.addEventListener("input", apply);
+        buttons.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                category = btn.dataset.filter;
+                buttons.forEach((b) => {
+                    b.classList.toggle("bg-forest", b === btn);
+                    b.classList.toggle("text-sand", b === btn);
+                    b.classList.toggle("bg-sandDark", b !== btn);
+                    b.classList.toggle("text-forest", b !== btn);
+                });
+                apply();
+            });
+        });
+        apply();
+    </script>
+</body>
+</html>

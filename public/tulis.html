@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Tulis Artikel | Atmanara</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Halaman internal untuk menulis artikel Jurnal Atmanara.">
+    <link rel="icon" href="./assets/logo-mark.png" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F3F8FB',
+                        sandDark: '#E4F0F6',
+                        sage: '#5EC4DC',
+                        sageDark: '#309CC0',
+                        forest: '#185484',
+                        clay: '#E85C5C',
+                        clayDark: '#D44545',
+                        earth: '#2F4E68',
+                        sun: '#F0A818',
+                        leaf: '#30B448'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Lora', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body class="bg-sand text-earth font-sans antialiased grain-overlay">
+    <header class="border-b border-earth/15 bg-sand/90">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="/blog/" class="flex items-center">
+                <img src="./assets/logo-atmanara.png" alt="Atma Nara" width="280" height="125" class="h-10 w-auto">
+            </a>
+            <span class="text-xs uppercase tracking-widest text-clay">Studio jurnal · tidak diindeks Google</span>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <section class="lg:col-span-5 space-y-5">
+            <h1 class="font-serif text-3xl text-forest">Tulis artikel baru</h1>
+            <p class="text-sm text-earth/80 font-light">Masuk dengan akun editor Supabase untuk menyimpan tulisan. Karena jurnal dipublikasikan sebagai situs statis, unduh HTML artikel lalu commit ke folder blog/ sebelum deploy.</p>
+            <div id="auth-panel" class="bg-sandDark/50 rounded-2xl p-5 space-y-3">
+                <h2 class="font-serif text-xl text-forest">Masuk editor</h2>
+                <input id="email" type="email" autocomplete="username" required placeholder="Email" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm">
+                <input id="password" type="password" autocomplete="current-password" required placeholder="Kata sandi" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm">
+                <button id="login" type="button" class="bg-forest text-sand px-5 py-3 rounded-2xl text-sm">Masuk</button>
+                <button id="logout" type="button" class="hidden bg-sandDark text-forest px-5 py-3 rounded-2xl text-sm">Keluar</button>
+                <p id="status" role="status" class="text-sm text-earth/80"></p>
+            </div>
+
+            <form id="editor" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="title">Judul *</label>
+                    <input id="title" required class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm" placeholder="Contoh: Belajar diam tanpa lari dari hidup">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="slug">Alamat URL (slug)</label>
+                    <input id="slug" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm" placeholder="otomatis dari judul">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="author">Penulis</label>
+                        <select id="author" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm">
+                            <option>Noel</option>
+                            <option>Arin</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="category">Kategori</label>
+                        <select id="category" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm">
+                            <option>Retret</option>
+                            <option>Jeda</option>
+                            <option>Komunitas</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="date">Tanggal terbit</label>
+                    <input id="date" type="date" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="excerpt">Ringkasan untuk Google (maks. 160 karakter) *</label>
+                    <textarea id="excerpt" required rows="3" maxlength="160" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm resize-none" placeholder="Satu atau dua kalimat yang menjelaskan isi tulisan."></textarea>
+                    <p class="text-xs text-earth/50 mt-1"><span id="excerpt-count">0</span>/160</p>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="body">Isi tulisan *</label>
+                    <textarea id="body" required rows="14" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm font-mono leading-relaxed" placeholder="## Judul bagian&#10;Paragraf biasa. **Tebal**.&#10;&#10;- Poin satu&#10;- Poin dua&#10;&#10;&gt; Kutipan&#10;&#10;[Teks tautan](/#kontak)"></textarea>
+                    <p class="text-xs text-earth/50 mt-2">Gunakan ## untuk subjudul, - untuk daftar, &gt; untuk kutipan, **tebal**, dan [teks](/tautan).</p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 bg-forest text-sand py-3 rounded-2xl text-sm font-medium">Simpan ke Supabase</button>
+                    <button type="button" id="copy-json" class="flex-1 bg-sandDark text-forest py-3 rounded-2xl text-sm font-medium">Salin data JSON</button>
+                    <button type="button" id="download-html" class="flex-1 bg-sandDark text-forest py-3 rounded-2xl text-sm font-medium">Unduh HTML artikel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="lg:col-span-7 space-y-6">
+            <div class="bg-white rounded-3xl border border-earth/15 p-8 min-h-[420px]">
+                <p class="text-xs uppercase tracking-widest text-clay" id="preview-category">Retret</p>
+                <h2 class="font-serif text-3xl text-forest mt-2 mb-3" id="preview-title">Judul akan muncul di sini</h2>
+                <p class="text-earth/70 font-light mb-6" id="preview-excerpt">Ringkasan meta description.</p>
+                <div class="prose-atmanara" id="preview-body"></div>
+            </div>
+
+            <div class="bg-sandDark/50 rounded-3xl border border-earth/15 p-6 space-y-3 text-sm">
+                <h3 class="font-serif text-xl text-forest">Setelah mengunduh</h3>
+                <ol class="list-decimal pl-5 space-y-2 text-earth/80 font-light">
+                    <li>Unduh HTML, lalu letakkan file di folder <strong class="font-medium text-forest">blog/</strong>.</li>
+                    <li>Tambahkan kartu artikel di <strong class="font-medium text-forest">blog/index.html</strong> (salin HTML di bawah).</li>
+                    <li>Tambahkan objek JSON ke <strong class="font-medium text-forest">data/posts.json</strong>.</li>
+                    <li>Tambahkan URL ke <strong class="font-medium text-forest">sitemap.xml</strong> dan <strong class="font-medium text-forest">feed.xml</strong>.</li>
+                    <li>Setelah situs daring, kirim sitemap di Google Search Console.</li>
+                </ol>
+                <label class="block text-xs font-semibold uppercase tracking-wider pt-2">Kartu untuk halaman Jurnal</label>
+                <textarea id="card-html" readonly rows="8" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-xs font-mono"></textarea>
+                <button type="button" id="copy-card" class="bg-forest text-sand px-4 py-2 rounded-full text-xs">Salin kartu HTML</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./assets/article-template.js"></script>
+    <script>
+        const title = document.getElementById("title");
+        const slug = document.getElementById("slug");
+        const author = document.getElementById("author");
+        const category = document.getElementById("category");
+        const date = document.getElementById("date");
+        const excerpt = document.getElementById("excerpt");
+        const body = document.getElementById("body");
+        date.value = new Date().toISOString().slice(0, 10);
+        const supabase = window.supabase.createClient("https://loigvzhkogqmtlmkapkl.supabase.co", "sb_publishable_cbCRQZ6yCuceaLYi3DwvQA_IqYuEDIH");
+        const status = document.getElementById("status");
+        const loginButton = document.getElementById("login");
+        const logoutButton = document.getElementById("logout");
+        const setSessionUi = (session) => {
+            const isEditor = session?.user?.app_metadata?.role === "editor";
+            document.getElementById("editor").classList.toggle("hidden", !isEditor);
+            document.getElementById("preview-body").closest(".bg-white").classList.toggle("hidden", !isEditor);
+            logoutButton.classList.toggle("hidden", !session);
+            loginButton.classList.toggle("hidden", !!session);
+            status.textContent = session ? `Masuk sebagai ${session.user.email}` : "Masuk dengan akun editor yang sudah dibuat di Supabase Auth.";
+            if (session && !isEditor) status.textContent = "Akun ini belum memiliki peran editor.";
+        };
+        loginButton.addEventListener("click", async () => {
+            status.textContent = "Memproses…";
+            const { error } = await supabase.auth.signInWithPassword({ email: document.getElementById("email").value, password: document.getElementById("password").value });
+            status.textContent = error ? error.message : "Berhasil masuk.";
+        });
+        logoutButton.addEventListener("click", async () => { await supabase.auth.signOut(); });
+        supabase.auth.onAuthStateChange((_event, session) => setSessionUi(session));
+        supabase.auth.getSession().then(({ data }) => setSessionUi(data.session));
+
+        body.value = `## Mulai dari kelelahan yang jujur
+Tulis paragraf pembuka yang hangat. Jelaskan masalah pembaca dalam bahasa sehari-hari.
+
+## Yang kami tawarkan
+- Satu ritme yang bisa dicoba
+- Satu undangan, bukan paksaan
+
+> Kalimat yang ingin diingat pembaca.
+
+Lanjutkan dengan tautan ke program, misalnya [konsultasi jadwal](/#kontak).`;
+
+        function payload() {
+            return {
+                title: title.value,
+                slug: slug.value || slugify(title.value),
+                author: author.value,
+                category: category.value,
+                date: date.value,
+                excerpt: excerpt.value,
+                body: body.value
+            };
+        }
+
+        function cardHtml(data) {
+            const s = data.slug || slugify(data.title);
+            const cat = data.category.toLowerCase();
+            return `<article class="post-card rounded-3xl border border-earth/15 bg-sandDark/40 p-7 flex flex-col" data-category="${escapeHtml(cat)}" data-search="${escapeHtml(`${s} ${data.title.toLowerCase()}`)}">
+    <span class="text-[10px] uppercase tracking-widest text-sage font-semibold">${escapeHtml(data.category)}</span>
+    <h2 class="font-serif text-2xl text-forest mt-3 mb-3"><a href="/blog/${encodeURIComponent(s)}" class="hover:text-clay">${escapeHtml(data.title)}</a></h2>
+    <p class="text-sm text-earth/80 font-light flex-1">${escapeHtml(data.excerpt)}</p>
+    <p class="text-xs text-earth/50 mt-5">${formatIdDate(data.date)} · ${data.author}</p>
+</article>`;
+        }
+
+        function refresh() {
+            const data = payload();
+            document.getElementById("preview-category").textContent = data.category || "Kategori";
+            document.getElementById("preview-title").textContent = data.title || "Judul akan muncul di sini";
+            document.getElementById("preview-excerpt").textContent = data.excerpt || "Ringkasan meta description.";
+            document.getElementById("preview-body").innerHTML = markdownToHtml(data.body || "");
+            document.getElementById("excerpt-count").textContent = (data.excerpt || "").length;
+            if (!slug.value && data.title) slug.placeholder = slugify(data.title);
+            document.getElementById("card-html").value = cardHtml(data);
+        }
+
+        ["input", "change"].forEach((evt) => {
+            [title, slug, author, category, date, excerpt, body].forEach((el) => el.addEventListener(evt, refresh));
+        });
+        refresh();
+
+        document.getElementById("editor").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const data = payload();
+            if (!data.title || !data.excerpt || !data.body) return;
+            const { data: auth } = await supabase.auth.getUser();
+            if (!auth.user || auth.user.app_metadata?.role !== "editor") { status.textContent = "Silakan masuk dengan akun editor."; return; }
+            const { error } = await supabase.from("posts").upsert({ ...data, read_time: "5 menit", published: true, updated_at: new Date().toISOString() }, { onConflict: "slug" });
+            status.textContent = error ? `Gagal menyimpan: ${error.message}` : "Tulisan berhasil disimpan ke Supabase.";
+        });
+
+        document.getElementById("copy-json").addEventListener("click", async () => {
+            const data = payload();
+            const json = JSON.stringify({
+                slug: data.slug || slugify(data.title),
+                title: data.title,
+                excerpt: data.excerpt,
+                date: data.date,
+                author: data.author,
+                category: data.category,
+                readTime: "5 menit"
+            }, null, 2);
+            await navigator.clipboard.writeText(json);
+            document.getElementById("copy-json").textContent = "Tersalin";
+            setTimeout(() => { document.getElementById("copy-json").textContent = "Salin data JSON"; }, 2000);
+        });
+
+        document.getElementById("download-html").addEventListener("click", () => {
+            const data = payload();
+            if (!data.title || !data.excerpt || !data.body) { status.textContent = "Lengkapi judul, ringkasan, dan isi terlebih dahulu."; return; }
+            const blob = new Blob([generateArticleHtml(data)], { type: "text/html;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = `${slugify(data.slug || data.title)}.html`;
+            link.click();
+            URL.revokeObjectURL(url);
+            status.textContent = "HTML artikel diunduh. Tambahkan ke folder blog/ sebelum deploy.";
+        });
+
+        document.getElementById("copy-card").addEventListener("click", async () => {
+            await navigator.clipboard.writeText(document.getElementById("card-html").value);
+            document.getElementById("copy-card").textContent = "Tersalin";
+            setTimeout(() => { document.getElementById("copy-card").textContent = "Salin kartu HTML"; }, 2000);
+        });
+    </script>
+</body>
+</html>

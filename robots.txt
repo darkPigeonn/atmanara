@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tulis.html
+Disallow: /studio.html
+
+Sitemap: https://atmanara.id/sitemap.xml

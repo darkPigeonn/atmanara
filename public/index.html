@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmanara | Retret Hening, Pendampingan Jiwa &amp; Ruang Sunyi</title>
+    <meta name="description" content="Atmanara mendampingi retret hening, jeda refleksi, dan pemulihan jiwa untuk individu, komunitas, serta institusi di Yogyakarta, Bandung, dan Jabodetabek.">
+    <meta name="keywords" content="retret hening, pendampingan retret, retret jiwa, refleksi diri, retreat Yogyakarta, burnout recovery, ruang sunyi, Jeda Jenak, Selasar Diri">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Atmanara">
+    <link rel="canonical" href="https://atmanara.id/">
+    <link rel="alternate" type="application/rss+xml" title="Jurnal Atmanara" href="https://atmanara.id/feed.xml">
+    <link rel="icon" href="./assets/logo-mark.png" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Atmanara">
+    <meta property="og:title" content="Atmanara | Retret Hening &amp; Pendampingan Jiwa">
+    <meta property="og:description" content="Ruang jeda dan pendampingan retret untuk menemukan kembali keheningan, kejelasan, dan kehangatan diri.">
+    <meta property="og:url" content="https://atmanara.id/">
+    <meta property="og:image" content="https://atmanara.id/assets/logo-atmanara.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Atmanara | Retret Hening &amp; Pendampingan Jiwa">
+    <meta name="twitter:description" content="Jasa pendampingan retret, refleksi diri, dan pemulihan jiwa bersama tim Atmanara.">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://atmanara.id/#organization",
+          "name": "Atmanara",
+          "url": "https://atmanara.id/",
+          "logo": "https://atmanara.id/assets/logo-atmanara.png",
+          "email": "sapa@atmanara.id",
+          "telephone": "+62-857-3507-1598",
+          "description": "Pendampingan retret, refleksi diri, dan pemulihan jiwa.",
+          "founder": [
+            {"@type": "Person", "name": "Bimo"},
+            {"@type": "Person", "name": "Arin"}
+          ],
+          "areaServed": ["Yogyakarta", "Bandung", "Jabodetabek"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://atmanara.id/#website",
+          "url": "https://atmanara.id/",
+          "name": "Atmanara",
+          "inLanguage": "id-ID",
+          "publisher": {"@id": "https://atmanara.id/#organization"}
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Apa itu Atmanara?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Atmanara adalah ruang pendampingan retret, refleksi diri, dan pemulihan jiwa yang didirikan Bimo dan Arin untuk individu, komunitas, serta institusi."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Siapa yang cocok mengikuti program Atmanara?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Program kami cocok bagi profesional yang lelah, guru, komunitas, sekolah, yayasan, dan siapa pun yang membutuhkan ruang aman untuk jeda dan merajut kembali diri."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Di mana retret Atmanara diadakan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pendampingan dapat diadakan di Yogyakarta, Bandung, Jabodetabek, atau lokasi yang disepakati bersama sesuai kebutuhan kelompok."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F3F8FB',
+                        sandDark: '#E4F0F6',
+                        sage: '#5EC4DC',
+                        sageDark: '#309CC0',
+                        forest: '#185484',
+                        clay: '#E85C5C',
+                        clayDark: '#D44545',
+                        earth: '#2F4E68',
+                        sun: '#F0A818',
+                        leaf: '#30B448'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Lora', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" as="image" href="./assets/hero.jpg">
+    <link rel="stylesheet" href="./assets/site.css?v=4">
+</head>
+<body class="bg-sand text-earth font-sans antialiased selection:bg-sage selection:text-white grain-overlay">
+    <a href="#beranda" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 z-50 bg-forest text-sand px-4 py-2 rounded-full">Lewati ke konten</a>
+    <div id="scroll-progress" aria-hidden="true"></div>
+    <nav class="scroll-dots hidden xl:flex fixed right-6 top-1/2 -translate-y-1/2 z-30 flex-col gap-3" aria-label="Progres halaman">
+        <a href="#beranda" data-section="beranda" title="Beranda"></a>
+        <a href="#tentang" data-section="tentang" title="Tentang"></a>
+        <a href="#program" data-section="program" title="Program"></a>
+        <a href="#fasilitator" data-section="fasilitator" title="Fasilitator"></a>
+        <a href="#jurnal" data-section="jurnal" title="Jurnal"></a>
+        <a href="#galeri" data-section="galeri" title="Galeri"></a>
+        <a href="#kontak" data-section="kontak" title="Kontak"></a>
+    </nav>
+
+    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-32 opacity-0 transition-all duration-500 bg-forest text-sand px-6 py-4 rounded-2xl shadow-xl flex items-center gap-3 border border-sage/30" role="status" aria-live="polite">
+        <div class="w-8 h-8 rounded-full bg-sage/20 flex items-center justify-center text-sage">
+            <i class="fa-solid fa-check"></i>
+        </div>
+        <div>
+            <h5 class="font-semibold text-sm" id="toast-title">Pesan Terkirim</h5>
+            <p class="text-xs text-sand/80" id="toast-desc">Tim Atmanara akan segera menghubungi Anda.</p>
+        </div>
+    </div>
+
+    <header id="site-header" class="site-header fixed top-0 left-0 right-0 z-40">
+        <div class="site-header-inner max-w-7xl mx-auto px-6 lg:px-12 h-24 flex items-center justify-between">
+            <a href="#beranda" class="flex items-center shrink-0">
+                <img src="/assets/atmanara.PNG" alt="Atma Nara" width="1809" height="788" class="site-logo h-11 sm:h-14 w-auto">
+            </a>
+
+            <nav class="site-nav desktop-nav hidden md:flex items-center gap-8 font-medium text-sm" aria-label="Menu utama">
+                <a href="#beranda">Beranda</a>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#program">Program Unggulan</a>
+                <a href="#fasilitator">Fasilitator</a>
+                <a href="/blog/">Jurnal</a>
+                <a href="#galeri">Galeri</a>
+                <a href="#kontak">Kontak</a>
+            </nav>
+
+            <div class="desktop-cta hidden md:flex items-center">
+                <a href="#kontak" class="header-cta bg-forest hover:bg-forest/90 text-sand px-6 py-3 rounded-full font-medium text-sm transition-all shadow-sm hover:shadow">
+                    Mulai Perjalanan
+                </a>
+            </div>
+
+            <button id="menu-btn" class="menu-toggle mobile-toggle md:hidden text-xl p-2 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-sand border-b border-earth/15 px-6 py-6 space-y-4 font-medium">
+            <a href="#beranda" class="block mobile-link hover:text-forest">Beranda</a>
+            <a href="#tentang" class="block mobile-link hover:text-forest">Tentang Kami</a>
+            <a href="#program" class="block mobile-link hover:text-forest">Program Unggulan</a>
+            <a href="#fasilitator" class="block mobile-link hover:text-forest">Fasilitator</a>
+            <a href="/blog/" class="block mobile-link hover:text-forest">Jurnal</a>
+            <a href="#galeri" class="block mobile-link hover:text-forest">Galeri</a>
+            <a href="#kontak" class="block mobile-link hover:text-forest">Kontak</a>
+            <div class="pt-2">
+                <a href="#kontak" class="block text-center bg-forest text-sand py-3 rounded-full font-medium mobile-link shadow-sm">
+                    Mulai Perjalanan
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <section id="beranda" class="hero-photo relative min-h-[100svh] flex items-center overflow-hidden">
+        <img src="./assets/hero.jpg" width="2000" height="1600" alt="Hutan berkabut, suasana retret hening Atmanara di alam terbuka" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-b from-forest/55 via-forest/50 to-forest/80"></div>
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10 w-full pt-32 pb-16 lg:pt-36 lg:pb-20">
+            <div class="max-w-3xl mx-auto text-center space-y-8 reveal is-in">
+                <div class="inline-flex items-center gap-2 bg-sand/15 text-sand px-4 py-2 rounded-full text-xs font-semibold tracking-widest uppercase border border-sand/20">
+                    <span class="w-2 h-2 rounded-full bg-sage"></span>
+                    <span>Ruang Jeda &amp; Pendampingan Jiwa</span>
+                </div>
+
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-sand font-normal leading-[1.25]">
+                    Menemukan Ruang Sunyi, <br><span class="italic text-sage">Merajut Kembali Diri</span> Bersama Atmanara.
+                </h1>
+
+                <p class="text-base sm:text-lg text-sand/85 font-light leading-relaxed max-w-2xl mx-auto">
+                    Jasa pendampingan retret, refleksi diri, dan program pemulihan jiwa untuk individu, komunitas, serta institusi yang merindukan kedalaman makna di tengah dinamika dunia modern.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+                    <a href="#program" class="w-full sm:w-auto bg-sand hover:bg-white text-forest px-8 py-4 rounded-full font-medium text-sm transition-all shadow-sm hover:shadow flex items-center justify-center gap-3">
+                        <span>Jelajahi Program</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                    <a href="#kontak" class="w-full sm:w-auto bg-sand/10 hover:bg-sand/20 text-sand px-8 py-4 rounded-full font-medium text-sm transition-all border border-sand/40 flex items-center justify-center gap-3">
+                        <span>Konsultasi Jadwal</span>
+                        <i class="fa-solid fa-calendar-days text-xs"></i>
+                    </a>
+                </div>
+
+                <p class="font-serif italic text-sand/90 text-lg pt-4">“Di dalam keheningan yang aman, jiwa menemukan kembali suaranya yang sejati.”</p>
+
+                <a href="#peta-perjalanan" class="scroll-cue inline-flex flex-col items-center gap-2 text-sand pt-4">
+                    <span class="text-[10px] font-semibold tracking-[0.2em] uppercase">Gulir pelan. Ada yang belum terungkap.</span>
+                    <i class="fa-solid fa-chevron-down text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="peta-perjalanan" class="pb-20">
+        <div class="max-w-5xl mx-auto px-6 lg:px-12">
+            <p class="text-center text-xs font-semibold tracking-widest uppercase text-clay mb-8 reveal">Lima ruang yang menanti di bawah</p>
+            <ol class="reveal-stagger grid grid-cols-1 sm:grid-cols-5 gap-4">
+                <li><a href="#tentang" class="block h-full rounded-2xl border border-earth/15 bg-sandDark/40 p-5 hover:border-sage hover:-translate-y-1 transition-all">
+                    <span class="font-serif text-2xl text-sageDark">01</span>
+                    <p class="mt-2 text-sm font-medium text-forest">Asal ruang ini</p>
+                    <p class="text-xs text-earth/60 mt-1 font-light">Mengapa Atmanara ada</p>
+                </a></li>
+                <li><a href="#program" class="block h-full rounded-2xl border border-earth/15 bg-sandDark/40 p-5 hover:border-sage hover:-translate-y-1 transition-all">
+                    <span class="font-serif text-2xl text-sageDark">02</span>
+                    <p class="mt-2 text-sm font-medium text-forest">Tiga jalur jeda</p>
+                    <p class="text-xs text-earth/60 mt-1 font-light">Pilih ritme Anda</p>
+                </a></li>
+                <li><a href="#fasilitator" class="block h-full rounded-2xl border border-earth/15 bg-sandDark/40 p-5 hover:border-sage hover:-translate-y-1 transition-all">
+                    <span class="font-serif text-2xl text-sageDark">03</span>
+                    <p class="mt-2 text-sm font-medium text-forest">Sembilan pendamping</p>
+                    <p class="text-xs text-earth/60 mt-1 font-light">Wajah di balik ruang aman</p>
+                </a></li>
+                <li><a href="#galeri" class="block h-full rounded-2xl border border-earth/15 bg-sandDark/40 p-5 hover:border-sage hover:-translate-y-1 transition-all">
+                    <span class="font-serif text-2xl text-sageDark">04</span>
+                    <p class="mt-2 text-sm font-medium text-forest">Suasana yang terasa</p>
+                    <p class="text-xs text-earth/60 mt-1 font-light">Momen yang tidak bisa diceritakan singkat</p>
+                </a></li>
+                <li><a href="#kontak" class="block h-full rounded-2xl border border-earth/15 bg-forest text-sand p-5 hover:-translate-y-1 transition-all">
+                    <span class="font-serif text-2xl text-sage">05</span>
+                    <p class="mt-2 text-sm font-medium">Mulai di sini</p>
+                    <p class="text-xs text-sand/70 mt-1 font-light">Setelah Anda siap, bukan terburu-buru</p>
+                </a></li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="bg-forest text-sand py-16 px-6">
+        <blockquote class="reveal max-w-3xl mx-auto text-center font-serif italic text-2xl sm:text-3xl leading-snug">
+            “Selasar adalah tempat transisi, jeda antara dunia luar yang bising dan ruang dalam yang tenang.”
+        </blockquote>
+        <p class="reveal text-center text-xs tracking-widest uppercase text-sage mt-6">Lalu, siapa yang menjaga selasar itu?</p>
+    </div>
+
+    <section id="tentang" class="about-section py-28 bg-sandDark/50 border-t border-earth/15">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="about-layout grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <div class="about-copy lg:col-span-6 space-y-6 reveal">
+                    <span class="about-eyebrow text-xs font-semibold tracking-widest uppercase text-clay block">Tentang Atmanara</span>
+                    <h2 class="about-title font-serif text-3xl sm:text-4xl text-forest leading-snug">
+                        Menemani Langkah Batin Melalui <span class="italic">Kedalaman &amp; Kehangatan</span>.
+                    </h2>
+                    <p class="text-earth/80 font-light leading-relaxed">
+                        Atmanara lahir dari keyakinan bahwa setiap individu dan kelompok membutuhkan ruang aman untuk berhenti sejenak. Didirikan oleh <strong class="font-medium text-forest">Bimo dan Arin</strong>, Atmanara menggabungkan prinsip psikologi, seni ekspresif, mindfulness, serta pendampingan retret kontemplatif yang humanis.
+                    </p>
+                    <p class="text-earth/80 font-light leading-relaxed">
+                        Kami percaya pemulihan tidak terjadi karena paksaan, melainkan melalui kehadiran yang tulus, mendengar dengan empati, dan ritme lambat yang menyembuhkan lelah mental serta spiritual.
+                    </p>
+
+                    <div class="about-stats grid grid-cols-2 gap-6 pt-6 border-t border-earth/15">
+                        <div>
+                            <div class="font-serif text-3xl text-forest font-semibold mb-1">100+</div>
+                            <div class="text-xs text-earth/70 uppercase tracking-wider">Lingkar Retret &amp; Sesi</div>
+                        </div>
+                        <div>
+                            <div class="font-serif text-3xl text-forest font-semibold mb-1">100%</div>
+                            <div class="text-xs text-earth/70 uppercase tracking-wider">Ruang Aman &amp; Konfidensial</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual lg:col-span-6 grid grid-cols-2 gap-4 reveal">
+                    <div class="about-column about-column-main space-y-4">
+                        <div class="about-photo about-photo-main rounded-2xl overflow-hidden shadow-lg aspect-[4/5] border border-earth/15">
+                            <img src="/assets/hero.jpg" width="2000" height="1600" alt="Suasana alam yang tenang untuk retret Atmanara" class="w-full h-full object-cover">
+                        </div>
+                        <div class="bg-forest text-sand p-6 rounded-2xl shadow-sm">
+                            <i class="fa-solid fa-feather text-sage text-xl mb-3 block"></i>
+                            <h3 class="font-serif font-medium text-base mb-1">Pendampingan Autentik</h3>
+                            <p class="text-xs text-sand/80 font-light">Menjaga keunikan perjalanan batin setiap peserta.</p>
+                        </div>
+                    </div>
+                    <div class="about-column about-column-side space-y-4 pt-8">
+                        <div class="bg-leaf/15 text-forest p-6 rounded-2xl shadow-sm border border-leaf/30">
+                            <i class="fa-solid fa-spa text-leaf text-xl mb-3 block"></i>
+                            <h3 class="font-serif font-medium text-base mb-1">Ruang Sunyi</h3>
+                            <p class="text-xs text-earth/80 font-light">Mengembalikan kejernihan pikiran di alam terbuka.</p>
+                        </div>
+                        <div class="about-photo about-photo-secondary rounded-2xl overflow-hidden shadow-lg aspect-[4/5] border border-earth/15">
+                            <img src="/assets/team/arin.jpg" width="800" height="1066" alt="Arin, salah satu pendiri Atmanara" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="chapter-cue">
+                <p>Keyakinan itu punya bentuk. Ada tiga jalur, masing-masing dengan ritme yang berbeda.</p>
+                <a href="#program">Turun ke program <i class="fa-solid fa-arrow-down ml-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="program" class="py-28">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-20 reveal">
+                <span class="text-xs font-semibold tracking-widest uppercase text-clay block">Program Unggulan Atmanara</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-forest">
+                    Rangkaian Ruang Jeda &amp; <span class="italic">Perjalanan Jiwa</span>
+                </h2>
+                <p class="text-earth/80 font-light">
+                    Kurikulum batiniah yang dirancang khusus untuk menyelaraskan kembali pikiran, emosi, dan panggilan hidup Anda.
+                </p>
+            </div>
+
+            <div class="reveal-stagger grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="bg-sandDark/40 rounded-3xl p-8 border border-earth/15 hover:border-sage transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-forest text-sand flex items-center justify-center mb-6 text-lg group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-mountain-sun"></i>
+                        </div>
+                        <span class="text-[10px] font-semibold tracking-widest uppercase text-sage block mb-1">Retret Hening Komunitas</span>
+                        <h3 class="font-serif text-2xl font-medium text-forest mb-4">Selasar Diri</h3>
+                        <p class="text-sm text-earth/80 font-light leading-relaxed mb-6">
+                            Program retreat hening terpanduan selama 3 hingga 5 hari di alam terbuka. Memberikan ruang bagi peserta untuk melepaskan burnout, berdiam diri, dan merajut kembali kedamaian batin.
+                        </p>
+                    </div>
+                    <a href="#kontak" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-forest group-hover:text-clay transition-colors pt-4 border-t border-earth/15">
+                        <span>Pesan Selasar Diri</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <article class="bg-sandDark/40 rounded-3xl p-8 border border-earth/15 hover:border-sage transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-sage text-forest flex items-center justify-center mb-6 text-lg group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-mug-hot"></i>
+                        </div>
+                        <span class="text-[10px] font-semibold tracking-widest uppercase text-clay block mb-1">Refleksi Harian &amp; Bulanan</span>
+                        <h3 class="font-serif text-2xl font-medium text-forest mb-4">Jeda Jenak</h3>
+                        <p class="text-sm text-earth/80 font-light leading-relaxed mb-6">
+                            Sesi jeda sejenak berdurasi 1 hari atau setengah hari bagi profesional, guru, dan tim kerja untuk menyegarkan pikiran, melatih komunikasi empatik, serta mengelola stres harian.
+                        </p>
+                    </div>
+                    <a href="#kontak" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-forest group-hover:text-clay transition-colors pt-4 border-t border-earth/15">
+                        <span>Pesan Jeda Jenak</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <article class="bg-sandDark/40 rounded-3xl p-8 border border-earth/15 hover:border-sage transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-clay text-sand flex items-center justify-center mb-6 text-lg group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-puzzle-piece"></i>
+                        </div>
+                        <span class="text-[10px] font-semibold tracking-widest uppercase text-forest block mb-1">Institusi &amp; Kelompok Khusus</span>
+                        <h3 class="font-serif text-2xl font-medium text-forest mb-4">Pendampingan Kustom</h3>
+                        <p class="text-sm text-earth/80 font-light leading-relaxed mb-6">
+                            Fasilitasi retret dan pelatihan kapasitas yang dirancang khusus sesuai dengan kebutuhan unik yayasan, sekolah, korporasi, atau komunitas Anda.
+                        </p>
+                    </div>
+                    <a href="#kontak" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-forest group-hover:text-clay transition-colors pt-4 border-t border-earth/15">
+                        <span>Rancang Program Kustom</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
+            </div>
+            <div class="chapter-cue">
+                <p>Program hanyalah kerangka. Yang membuatnya hangat adalah orang-orang yang menemani.</p>
+                <a href="#fasilitator">Temui sembilan pendamping <i class="fa-solid fa-arrow-down ml-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="fasilitator" class="py-28 bg-sandDark/50 border-t border-earth/15 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="reveal is-in grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-14">
+                <div class="lg:col-span-7 space-y-4">
+                    <span class="text-xs font-semibold tracking-widest uppercase text-clay block">Fasilitator Anda</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl text-forest leading-tight">Wajah-wajah yang menjaga ruang aman.</h2>
+                </div>
+                <p class="lg:col-span-5 text-earth/80 font-light leading-relaxed">
+                    Bukan panggung pembicara. Arahkan kursor ke wajahnya — ceritanya baru muncul. Di ponsel, ketuk fotonya.
+                </p>
+            </div>
+
+            <div class="reveal is-in grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-16">
+                <article class="team-reveal team-profile group rounded-[2rem] overflow-hidden shadow-xl cursor-pointer" tabindex="0">
+                    <div class="team-portrait relative min-h-[520px] overflow-hidden">
+                    <img src="./assets/team/bimo.jpg" width="800" height="1066" alt="Bimo, Founder Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-8 pb-12 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-sage/90 text-forest text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Founder</span>
+                        <h3 class="font-serif text-4xl">Bimo</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                    </div>
+                    </div>
+                    <p class="team-bio team-profile-bio text-sm text-earth font-light leading-relaxed max-w-md">Menghadirkan harmoni melalui medium suara dan seni ekspresif, memandu Anda dengan lembut untuk melepaskan beban emosi yang terpendam.</p>
+                </article>
+                <article class="team-reveal team-profile group rounded-[2rem] overflow-hidden shadow-xl md:mt-12 cursor-pointer" tabindex="0">
+                    <div class="team-portrait relative min-h-[520px] overflow-hidden">
+                    <img src="./assets/team/arin.jpg" width="800" height="1066" alt="Arin, Founder Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-8 pb-12 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-clay text-sand text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Founder</span>
+                        <h3 class="font-serif text-4xl">Arin</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                    </div>
+                    </div>
+                    <p class="team-bio team-profile-bio text-sm text-earth font-light leading-relaxed max-w-md">Berbekal pemahaman psikologi yang mendalam, ia memadukan filosofi penerimaan diri dengan asana ringan, menciptakan ruang aman untuk memeluk kerentanan.</p>
+                </article>
+            </div>
+
+            <div class="flex items-end justify-between gap-4 mb-6 reveal is-in">
+                <div>
+                    <p class="text-xs font-semibold tracking-widest uppercase text-sageDark">Lingkar fasilitator</p>
+                    <h3 class="font-serif text-2xl text-forest mt-1">Tujuh kehadiran, tujuh bahasa tubuh.</h3>
+                </div>
+                <div class="hidden sm:flex gap-2">
+                    <button id="team-prev" type="button" class="w-11 h-11 rounded-full border border-earth/20 bg-sand text-forest hover:bg-forest hover:text-sand transition-colors" aria-label="Geser ke kiri">
+                        <i class="fa-solid fa-chevron-left text-sm"></i>
+                    </button>
+                    <button id="team-next" type="button" class="w-11 h-11 rounded-full border border-earth/20 bg-sand text-forest hover:bg-forest hover:text-sand transition-colors" aria-label="Geser ke kanan">
+                        <i class="fa-solid fa-chevron-right text-sm"></i>
+                    </button>
+                </div>
+            </div>
+            <p class="sm:hidden text-xs text-earth/50 mb-3">Geser ke samping untuk melihat semua tim</p>
+            <div id="team-track" class="team-track">
+                <article class="team-card team-reveal group relative rounded-[2rem] overflow-hidden min-h-[480px] shadow-xl cursor-pointer" tabindex="0">
+                    <img src="./assets/team/brian.jpg" width="480" height="640" alt="Brian, Facilitator Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-6 pb-10 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-sage/90 text-forest text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Regulasi emosi</span>
+                        <h3 class="font-serif text-3xl">Brian</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                        <p class="team-bio text-sm text-sand font-light leading-relaxed">Spesialis regulasi emosi dan pemulihan trauma. Ia hadir menemani langkah Anda dalam merajut kembali pola pikir adaptif yang memberdayakan.</p>
+                    </div>
+                </article>
+                <article class="team-card team-reveal group relative rounded-[2rem] overflow-hidden min-h-[480px] shadow-xl cursor-pointer" tabindex="0">
+                    <img src="./assets/team/maura.jpg" width="480" height="640" alt="Maura, Facilitator Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-6 pb-10 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-leaf text-sand text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Meditasi</span>
+                        <h3 class="font-serif text-3xl">Maura</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                        <p class="team-bio text-sm text-sand font-light leading-relaxed">Membantu Anda menyelami keheningan batin melalui praktik meditasi dan refleksi, menghadirkan ketenangan sejati di tengah riuhnya pikiran.</p>
+                    </div>
+                </article>
+                <article class="team-card team-reveal group relative rounded-[2rem] overflow-hidden min-h-[480px] shadow-xl cursor-pointer" tabindex="0">
+                    <img src="./assets/team/scarlett.jpg" width="480" height="640" alt="Scarlett, Facilitator Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-6 pb-10 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-clay text-sand text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Mindfulness</span>
+                        <h3 class="font-serif text-3xl">Scarlett</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                        <p class="team-bio text-sm text-sand font-light leading-relaxed">Dengan lebih dari satu dekade dedikasi di jalur mindfulness, ia setia merawat ruang aman yang memungkinkan jiwa Anda beristirahat dan pulih seutuhnya.</p>
+                    </div>
+                </article>
+                <article class="team-card team-reveal group relative rounded-[2rem] overflow-hidden min-h-[480px] shadow-xl cursor-pointer" tabindex="0">
+                    <img src="./assets/team/gabs.jpg" width="480" height="640" alt="Gabs, Facilitator Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-6 pb-10 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-sun text-forest text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Napas &amp; gerak</span>
+                        <h3 class="font-serif text-3xl">Gabs</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                        <p class="team-bio text-sm text-sand font-light leading-relaxed">Membimbing Anda untuk kembali pulang ke dalam tubuh lewat harmoni pernapasan dan pergerakan yang berkesadaran penuh.</p>
+                    </div>
+                </article>
+                <article class="team-card team-reveal group relative rounded-[2rem] overflow-hidden min-h-[480px] shadow-xl cursor-pointer" tabindex="0">
+                    <img src="./assets/team/stef.jpg" width="480" height="640" alt="Stef, Facilitator Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-6 pb-10 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-sage text-forest text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Terapi gerak</span>
+                        <h3 class="font-serif text-3xl">Stef</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                        <p class="team-bio text-sm text-sand font-light leading-relaxed">Mengajak Anda merilis ketegangan fisik dan mental melalui terapi gerak intuitif, membiarkan tubuh bercerita dan memulihkan dirinya sendiri.</p>
+                    </div>
+                </article>
+                <article class="team-card team-reveal group relative rounded-[2rem] overflow-hidden min-h-[480px] shadow-xl cursor-pointer" tabindex="0">
+                    <img src="./assets/team/inu.jpg" width="480" height="640" alt="Inu, Facilitator Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-6 pb-10 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-sageDark text-sand text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Jurnal</span>
+                        <h3 class="font-serif text-3xl">Inu</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                        <p class="team-bio text-sm text-sand font-light leading-relaxed">Pendamping hangat dalam perjalanan penulisan jurnal dan eksplorasi diri, menuntun Anda menemukan jawaban yang selama ini bersembunyi di dalam hati.</p>
+                    </div>
+                </article>
+                <article class="team-card team-reveal group relative rounded-[2rem] overflow-hidden min-h-[480px] shadow-xl cursor-pointer" tabindex="0">
+                    <img src="./assets/team/itin.jpg" width="480" height="640" alt="Itin, Facilitator Atmanara" class="founder-photo absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="team-veil absolute inset-0 bg-gradient-to-t from-forest from-10% via-forest/50 via-40% to-transparent opacity-70"></div>
+                    <div class="absolute inset-0 z-10 flex flex-col justify-end p-6 pb-10 text-sand">
+                        <span class="inline-flex w-fit rounded-full bg-leaf text-sand text-[10px] font-semibold tracking-widest uppercase px-3 py-1 mb-3">Slow living</span>
+                        <h3 class="font-serif text-3xl">Itin</h3>
+                        <p class="team-hint text-sage">Arahkan untuk mengenal <i class="fa-solid fa-plus text-[8px]"></i></p>
+                        <p class="team-bio text-sm text-sand font-light leading-relaxed">Menggunakan pendekatan koneksi alam dan pelambatan ritme hidup (slow living) untuk membantu Anda menumbuhkan kembali akar kedamaian batin.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="chapter-cue">
+                <p>Setelah bertemu orangnya, baca pelan-pelan bahasa yang kami pakai untuk kelelahan dan harapan.</p>
+                <a href="#jurnal">Buka jurnal <i class="fa-solid fa-arrow-down ml-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="jurnal" class="py-28 border-t border-earth/15">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="reveal flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-16">
+                <div class="max-w-2xl space-y-4">
+                    <span class="text-xs font-semibold tracking-widest uppercase text-clay block">Jurnal Atmanara</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-forest">Bacaan lembut untuk perjalanan batin</h2>
+                    <p class="text-earth/80 font-light">Artikel pendek tentang retret hening, jeda kerja, dan cara merawat ruang aman. Ditulis agar mudah dibaca, dibagikan, dan ditemukan di Google.</p>
+                </div>
+                <a href="/blog/" class="inline-flex items-center gap-2 text-sm font-medium text-forest">
+                    Lihat semua tulisan <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+            <div class="reveal-stagger grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="rounded-3xl border border-earth/15 bg-sandDark/40 p-7 flex flex-col">
+                    <span class="text-[10px] uppercase tracking-widest text-sage font-semibold">Retret</span>
+                    <h3 class="font-serif text-xl text-forest mt-3 mb-3"><a href="/blog/retret-hening-untuk-jiwa" class="hover:text-clay">Apa itu retret hening, dan mengapa jiwa membutuhkannya</a></h3>
+                    <p class="text-sm text-earth/80 font-light flex-1">Retret hening bukan pelarian dari hidup, melainkan ruang aman untuk mendengar kembali suara diri.</p>
+                    <p class="text-xs text-earth/50 mt-5">20 Oktober 2026 · Bimo</p>
+                </article>
+                <article class="rounded-3xl border border-earth/15 bg-sandDark/40 p-7 flex flex-col">
+                    <span class="text-[10px] uppercase tracking-widest text-clay font-semibold">Jeda</span>
+                    <h3 class="font-serif text-xl text-forest mt-3 mb-3"><a href="/blog/jeda-sejenak-di-tengah-kerja" class="hover:text-clay">Jeda sejenak di tengah kerja</a></h3>
+                    <p class="text-sm text-earth/80 font-light flex-1">Libur semata belum tentu memulihkan. Jeda yang dirancang dengan sadar membantu pikiran kembali jernih.</p>
+                    <p class="text-xs text-earth/50 mt-5">14 Oktober 2026 · Arin</p>
+                </article>
+                <article class="rounded-3xl border border-earth/15 bg-sandDark/40 p-7 flex flex-col">
+                    <span class="text-[10px] uppercase tracking-widest text-forest font-semibold">Komunitas</span>
+                    <h3 class="font-serif text-xl text-forest mt-3 mb-3"><a href="/blog/merancang-ruang-aman-komunitas" class="hover:text-clay">Merancang ruang aman dalam komunitas</a></h3>
+                    <p class="text-sm text-earth/80 font-light flex-1">Ruang aman tidak muncul dari slogan. Ia dibangun dari kehadiran dan ritme yang menghormati setiap orang.</p>
+                    <p class="text-xs text-earth/50 mt-5">6 Oktober 2026 · Arin</p>
+                </article>
+            </div>
+            <div class="chapter-cue">
+                <p>Kata-kata selesai. Berikutnya, yang hanya bisa dirasakan: suasana.</p>
+                <a href="#galeri">Lihat momennya <i class="fa-solid fa-arrow-down ml-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-28 bg-sandDark/50 border-t border-earth/15">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-20 reveal">
+                <span class="text-xs font-semibold tracking-widest uppercase text-clay block">Galeri Atmanara</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-forest">
+                    Momen Keheningan &amp; <span class="italic">Perjalanan Batin</span>
+                </h2>
+                <p class="text-earth/80 font-light">
+                    Suasana asri, hangat, dan kontemplatif yang menyambut Anda di setiap program retret kami.
+                </p>
+            </div>
+
+            <div class="reveal-stagger grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <figure class="rounded-3xl overflow-hidden shadow-md aspect-[4/3] border border-earth/15 group">
+                    <img src="https://placehold.co/600x450/5EC4DC/F3F8FB?text=Lingkar+Sharing+Hati" width="600" height="450" alt="Lingkar sharing hati dalam retret Atmanara" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </figure>
+                <figure class="rounded-3xl overflow-hidden shadow-md aspect-[4/3] border border-earth/15 group">
+                    <img src="https://placehold.co/600x450/E85C5C/F3F8FB?text=Jalan+Hening+Pagi" width="600" height="450" alt="Jalan hening pagi di alam terbuka" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </figure>
+                <figure class="rounded-3xl overflow-hidden shadow-md aspect-[4/3] border border-earth/15 group">
+                    <img src="https://placehold.co/600x450/185484/F3F8FB?text=Sesi+Journaling+Pribadi" width="600" height="450" alt="Sesi journaling pribadi peserta retret" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </figure>
+                <figure class="rounded-3xl overflow-hidden shadow-md aspect-[4/3] border border-earth/15 group">
+                    <img src="https://placehold.co/600x450/F0A818/F3F8FB?text=Refleksi+Alam+Terbuka" width="600" height="450" alt="Refleksi di alam terbuka bersama Atmanara" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </figure>
+                <figure class="rounded-3xl overflow-hidden shadow-md aspect-[4/3] border border-earth/15 group">
+                    <img src="https://placehold.co/600x450/30B448/F3F8FB?text=Teh+Hangat+dan+Keheningan" width="600" height="450" alt="Teh hangat dan keheningan di rumah retret" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </figure>
+                <figure class="rounded-3xl overflow-hidden shadow-md aspect-[4/3] border border-earth/15 group">
+                    <img src="https://placehold.co/600x450/309CC0/F3F8FB?text=Malam+Kontemplasi" width="600" height="450" alt="Malam kontemplasi retret jiwa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </figure>
+            </div>
+            <div class="chapter-cue">
+                <p>Jika masih ada yang ingin ditanyakan, jawabannya ada di bawah. Jika sudah cukup, ruang terakhir adalah undangan.</p>
+                <a href="#kontak">Lanjut ke undangan <i class="fa-solid fa-arrow-down ml-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-28">
+        <div class="max-w-3xl mx-auto px-6 lg:px-12">
+            <h2 class="reveal font-serif text-3xl sm:text-4xl text-forest text-center mb-12">Pertanyaan yang sering muncul</h2>
+            <div class="reveal-stagger space-y-4">
+                <details class="group bg-sandDark/40 border border-earth/15 rounded-2xl p-6">
+                    <summary class="font-medium text-forest cursor-pointer">Apa itu Atmanara?</summary>
+                    <p class="mt-3 text-sm text-earth/80 font-light leading-relaxed">Atmanara adalah ruang pendampingan retret, refleksi diri, dan pemulihan jiwa yang didirikan Bimo dan Arin untuk individu, komunitas, serta institusi.</p>
+                </details>
+                <details class="group bg-sandDark/40 border border-earth/15 rounded-2xl p-6">
+                    <summary class="font-medium text-forest cursor-pointer">Siapa yang cocok mengikuti program ini?</summary>
+                    <p class="mt-3 text-sm text-earth/80 font-light leading-relaxed">Profesional yang lelah, guru, komunitas, sekolah, yayasan, dan siapa pun yang membutuhkan ruang aman untuk jeda tanpa dipaksa berubah.</p>
+                </details>
+                <details class="group bg-sandDark/40 border border-earth/15 rounded-2xl p-6">
+                    <summary class="font-medium text-forest cursor-pointer">Di mana retret diadakan?</summary>
+                    <p class="mt-3 text-sm text-earth/80 font-light leading-relaxed">Yogyakarta, Bandung, Jabodetabek, atau lokasi yang disepakati bersama sesuai kebutuhan kelompok Anda.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="py-28 bg-sandDark/50 border-t border-earth/15">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+                <div class="lg:col-span-5 space-y-8 reveal">
+                    <div class="space-y-4">
+                        <span class="text-xs font-semibold tracking-widest uppercase text-clay block">Hubungi Atmanara</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl text-forest">
+                            Mari Memulai <span class="italic">Perjalanan</span> Bersama
+                        </h2>
+                        <p class="text-earth/80 font-light leading-relaxed">
+                            Punya pertanyaan seputar program Selasar Diri, Jeda Jenak, atau ingin merancang program khusus bersama tim Atmanara? Hubungi kami melalui formulir di samping.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-sage/20 text-forest flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-sm text-forest">Rumah Retret Atmanara</h3>
+                                <p class="text-xs text-earth/70 mt-1">Yogyakarta / Bandung / Jabodetabek</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-sage/20 text-forest flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-sm text-forest">Email Resmi</h3>
+                                <p class="text-xs text-earth/70 mt-1"><a href="mailto:sapa@atmanara.id" class="hover:text-forest">sapa@atmanara.id</a></p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-sage/20 text-forest flex items-center justify-center shrink-0">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-sm text-forest">WhatsApp Konsultasi</h3>
+                                <p class="text-xs text-earth/70 mt-1"><a href="https://wa.me/6285735071598" class="hover:text-forest">+62 857-3507-1598</a> (Tim Atmanara)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <div class="bg-sand p-8 sm:p-10 rounded-3xl border border-earth/15 shadow-sm">
+                        <h3 class="font-serif text-2xl text-forest mb-6">Formulir Permintaan Jadwal &amp; Sesi</h3>
+                        
+                        <form id="consultation-form" class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-earth/80 mb-2" for="name">Nama Lengkap *</label>
+                                    <input type="text" id="name" name="name" autocomplete="name" required class="w-full bg-sandDark/50 px-4 py-3 rounded-2xl border border-earth/20 focus:outline-none focus:border-forest text-sm text-earth" placeholder="cth: Siska Pratiwi">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-earth/80 mb-2" for="institution">Instansi / Komunitas / Personal *</label>
+                                    <input type="text" id="institution" name="institution" required class="w-full bg-sandDark/50 px-4 py-3 rounded-2xl border border-earth/20 focus:outline-none focus:border-forest text-sm text-earth" placeholder="cth: Pribadi / Komunitas Guru">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-earth/80 mb-2" for="contact">No. WhatsApp / Email *</label>
+                                    <input type="text" id="contact" name="contact" required class="w-full bg-sandDark/50 px-4 py-3 rounded-2xl border border-earth/20 focus:outline-none focus:border-forest text-sm text-earth" placeholder="cth: 08123456789">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-earth/80 mb-2" for="service">Pilihan Program *</label>
+                                    <select id="service" name="service" class="w-full bg-sandDark/50 px-4 py-3 rounded-2xl border border-earth/20 focus:outline-none focus:border-forest text-sm text-earth">
+                                        <option value="Selasar Diri (Retret Hening)">Selasar Diri (Retret Hening)</option>
+                                        <option value="Jeda Jenak (Refleksi Singkat)">Jeda Jenak (Refleksi Singkat)</option>
+                                        <option value="Pendampingan Kustom">Pendampingan Kustom (Institusi/Komunitas)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-earth/80 mb-2" for="message">Pesan / Detail Kebutuhan *</label>
+                                <textarea id="message" name="message" rows="4" required class="w-full bg-sandDark/50 px-4 py-3 rounded-2xl border border-earth/20 focus:outline-none focus:border-forest text-sm text-earth resize-none" placeholder="Tuliskan perkiraan jumlah peserta, jadwal yang diinginkan, atau tujuan retret Anda..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-forest hover:bg-forest/90 text-sand py-4 rounded-2xl font-medium text-sm transition-all shadow-sm hover:shadow flex items-center justify-center gap-3">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Kirim Permintaan Konsultasi</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="bg-forest text-sand py-16 border-t border-earth/15">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4 md:col-span-2">
+                    <a href="#beranda" class="inline-flex items-center bg-white rounded-2xl px-3 py-2">
+                        <img src="/assets/atmanara.PNG" alt="Atma Nara" width="1809" height="788" class="h-12 w-auto">
+                    </a>
+                    <p class="text-sm text-sand/70 font-light max-w-sm leading-relaxed">
+                        Tim jasa pendamping retret dan refleksi batin yang diinisiasi oleh Bimo dan Arin untuk menghadirkan ruang sunyi, keheningan, serta pemulihan jiwa.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <h2 class="text-xs font-semibold tracking-widest uppercase text-sage">Navigasi</h2>
+                    <ul class="space-y-2 text-sm text-sand/80 font-light">
+                        <li><a href="#beranda" class="hover:text-white transition-colors">Beranda</a></li>
+                        <li><a href="#tentang" class="hover:text-white transition-colors">Tentang Kami</a></li>
+                        <li><a href="#program" class="hover:text-white transition-colors">Program Unggulan</a></li>
+                        <li><a href="/blog/" class="hover:text-white transition-colors">Jurnal</a></li>
+                        <li><a href="#galeri" class="hover:text-white transition-colors">Galeri</a></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-4">
+                    <h2 class="text-xs font-semibold tracking-widest uppercase text-sage">Terhubung</h2>
+                    <div class="flex items-center gap-3">
+                        <a href="https://instagram.com" rel="noopener" aria-label="Instagram Atmanara" class="w-10 h-10 rounded-full bg-sand/10 text-sand flex items-center justify-center hover:bg-sage hover:text-forest transition-all">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/6285735071598" rel="noopener" aria-label="WhatsApp Atmanara" class="w-10 h-10 rounded-full bg-sand/10 text-sand flex items-center justify-center hover:bg-sage hover:text-forest transition-all">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="./feed.xml" aria-label="RSS Jurnal Atmanara" class="w-10 h-10 rounded-full bg-sand/10 text-sand flex items-center justify-center hover:bg-sage hover:text-forest transition-all">
+                            <i class="fa-solid fa-rss"></i>
+                        </a>
+                    </div>
+                    <p class="text-xs text-sand/50 pt-2">© 2026 Atmanara. Hak cipta dilindungi.</p>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-sand/10 text-center text-xs text-sand/40">
+                <span class="font-serif italic">"Menemukan ruang sunyi, merajut kembali diri bersama Atmanara."</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/site.js?v=5"></script>
+</body>
+</html>

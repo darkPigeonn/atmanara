@@ -1,0 +1,286 @@
+body {
+  background-color: #F3F8FB;
+  color: #2F4E68;
+}
+.grain-overlay {
+  background-image: radial-gradient(rgba(24, 84, 132, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+.prose-atmanara h2 {
+  font-family: Lora, serif;
+  color: #185484;
+  font-size: 1.75rem;
+  margin: 2rem 0 0.75rem;
+  line-height: 1.35;
+}
+.prose-atmanara h3 {
+  font-family: Lora, serif;
+  color: #185484;
+  font-size: 1.25rem;
+  margin: 1.5rem 0 0.5rem;
+}
+.prose-atmanara p {
+  color: rgba(47, 78, 104, 0.85);
+  font-weight: 300;
+  line-height: 1.8;
+  margin-bottom: 1.15rem;
+}
+.prose-atmanara ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin: 0 0 1.25rem;
+  color: rgba(47, 78, 104, 0.85);
+  font-weight: 300;
+  line-height: 1.8;
+}
+.prose-atmanara li + li {
+  margin-top: 0.35rem;
+}
+.prose-atmanara blockquote {
+  border-left: 3px solid #5EC4DC;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  margin: 1.5rem 0;
+  font-family: Lora, serif;
+  font-style: italic;
+  color: #185484;
+}
+.prose-atmanara a {
+  color: #309CC0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-atmanara strong {
+  font-weight: 500;
+  color: #185484;
+}
+
+.site-header {
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.site-header .site-nav a {
+  color: rgba(243, 248, 251, 0.92);
+  transition: color 0.2s ease;
+}
+.site-header .site-nav a:hover {
+  color: #fff;
+}
+.site-header .menu-toggle {
+  color: #F3F8FB;
+}
+.site-header .site-logo {
+  filter: drop-shadow(0 2px 12px rgba(243, 248, 251, 0.55));
+  transition: filter 0.3s ease;
+}
+.site-header .header-cta {
+  background: #F3F8FB;
+  color: #185484;
+}
+.site-header .header-cta:hover {
+  background: #fff;
+  color: #185484;
+}
+.site-header.is-solid {
+  background: rgba(243, 248, 251, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom-color: rgba(47, 78, 104, 0.15);
+  box-shadow: 0 8px 24px rgba(24, 84, 132, 0.08);
+}
+.site-header.is-solid .site-nav a {
+  color: rgba(47, 78, 104, 0.8);
+}
+.site-header.is-solid .site-nav a:hover {
+  color: #185484;
+}
+.site-header.is-solid .menu-toggle {
+  color: #185484;
+}
+.site-header.is-solid .site-logo {
+  filter: none;
+}
+.site-header.is-solid .header-cta {
+  background: #185484;
+  color: #F3F8FB;
+}
+.site-header.is-solid .header-cta:hover {
+  background: rgba(24, 84, 132, 0.9);
+  color: #F3F8FB;
+}
+
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  z-index: 60;
+  background: linear-gradient(90deg, #30B448, #5EC4DC, #185484, #E85C5C);
+  transform-origin: left;
+}
+
+.scroll-dots a {
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: 1px solid #185484;
+  background: transparent;
+  transition: transform 0.25s ease, background 0.25s ease, height 0.25s ease;
+}
+.scroll-dots a.is-active {
+  background: #185484;
+  height: 22px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.85s ease, transform 0.85s ease;
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal-stagger.is-in > *:nth-child(1) { transition-delay: 0.05s; }
+.reveal-stagger.is-in > *:nth-child(2) { transition-delay: 0.12s; }
+.reveal-stagger.is-in > *:nth-child(3) { transition-delay: 0.19s; }
+.reveal-stagger.is-in > *:nth-child(4) { transition-delay: 0.26s; }
+.reveal-stagger.is-in > *:nth-child(5) { transition-delay: 0.33s; }
+.reveal-stagger.is-in > *:nth-child(6) { transition-delay: 0.4s; }
+.reveal-stagger.is-in > *:nth-child(7) { transition-delay: 0.47s; }
+.reveal-stagger.is-in > *:nth-child(8) { transition-delay: 0.54s; }
+.reveal-stagger.is-in > *:nth-child(9) { transition-delay: 0.61s; }
+.reveal-stagger.is-in > * {
+  opacity: 1;
+  transform: none;
+}
+
+.scroll-cue {
+  animation: cue-bounce 2.4s ease-in-out infinite;
+}
+@keyframes cue-bounce {
+  0%, 100% { transform: translateY(0); opacity: 0.55; }
+  50% { transform: translateY(10px); opacity: 1; }
+}
+
+.chapter-cue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+.chapter-cue p {
+  font-family: Lora, serif;
+  font-style: italic;
+  color: #185484;
+  font-size: 1.15rem;
+  max-width: 36rem;
+  line-height: 1.6;
+}
+.chapter-cue a {
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #309CC0;
+}
+
+.team-track {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1.5rem;
+  padding: 0.5rem 0 1.5rem;
+  scrollbar-width: none;
+}
+.team-track::-webkit-scrollbar {
+  display: none;
+}
+.team-card {
+  flex: 0 0 min(82vw, 340px);
+  scroll-snap-align: start;
+}
+@media (min-width: 768px) {
+  .team-card {
+    flex-basis: 320px;
+  }
+}
+.founder-photo {
+  object-position: center 40%;
+}
+.team-bio {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateY(14px);
+  transition: max-height 0.45s ease, opacity 0.4s ease, transform 0.45s ease, margin 0.45s ease;
+  margin-top: 0;
+}
+.team-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-height: 2rem;
+  margin-top: 0.75rem;
+  overflow: hidden;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.3s ease, margin 0.3s ease;
+}
+.team-reveal:hover .team-bio,
+.team-reveal:focus-within .team-bio,
+.team-reveal.is-open .team-bio {
+  max-height: 12rem;
+  opacity: 1;
+  transform: none;
+  margin-top: 0.75rem;
+}
+.team-reveal:hover .team-hint,
+.team-reveal:focus-within .team-hint,
+.team-reveal.is-open .team-hint {
+  max-height: 0;
+  margin-top: 0;
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+}
+.team-reveal .team-veil {
+  transition: opacity 0.45s ease;
+}
+.team-reveal:hover .team-veil,
+.team-reveal:focus-within .team-veil,
+.team-reveal.is-open .team-veil {
+  opacity: 1;
+}
+.team-reveal .team-bio {
+  text-shadow: 0 1px 12px rgba(8, 28, 48, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-stagger > * {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .scroll-cue {
+    animation: none;
+  }
+  .team-bio,
+  .team-hint,
+  .team-reveal .team-veil {
+    transition: none;
+  }
+}

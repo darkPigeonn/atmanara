@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Jurnal Atmanara</title>
+    <link>https://atmanara.id/blog/</link>
+    <description>Catatan retret, jeda, dan pendampingan jiwa dari Atmanara.</description>
+    <language>id</language>
+    <atom:link href="https://atmanara.id/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apa itu retret hening, dan mengapa jiwa membutuhkannya</title>
+      <link>https://atmanara.id/blog/retret-hening-untuk-jiwa</link>
+      <guid>https://atmanara.id/blog/retret-hening-untuk-jiwa</guid>
+      <pubDate>Tue, 20 Oct 2026 08:00:00 +0700</pubDate>
+      <description>Retret hening bukan pelarian dari hidup, melainkan ruang aman untuk mendengar kembali suara diri di tengah kelelahan modern.</description>
+    </item>
+    <item>
+      <title>Jeda sejenak di tengah kerja: cara merancang istirahat yang menyembuhkan</title>
+      <link>https://atmanara.id/blog/jeda-sejenak-di-tengah-kerja</link>
+      <guid>https://atmanara.id/blog/jeda-sejenak-di-tengah-kerja</guid>
+      <pubDate>Wed, 14 Oct 2026 08:00:00 +0700</pubDate>
+      <description>Libur semata belum tentu memulihkan. Jeda yang dirancang dengan sadar membantu profesional, guru, dan tim kerja kembali jernih.</description>
+    </item>
+    <item>
+      <title>Merancang ruang aman dalam komunitas, sekolah, dan institusi</title>
+      <link>https://atmanara.id/blog/merancang-ruang-aman-komunitas</link>
+      <guid>https://atmanara.id/blog/merancang-ruang-aman-komunitas</guid>
+      <pubDate>Tue, 06 Oct 2026 08:00:00 +0700</pubDate>
+      <description>Ruang aman tidak muncul dari slogan. Ia dibangun dari kehadiran, kerahasiaan, dan ritme yang menghormati setiap orang.</description>
+    </item>
+  </channel>
+</rss>
