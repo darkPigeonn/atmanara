@@ -6,8 +6,11 @@
     <title>Studio Tulis Artikel | Atmanara</title>
     <meta name="robots" content="noindex, nofollow">
     <meta name="description" content="Halaman internal untuk menulis artikel Jurnal Atmanara.">
-    <link rel="icon" href="./assets/logo-mark.png" type="image/png">
-    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" href="/assets/atmanara.PNG">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -38,23 +41,25 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="./assets/site.css">
+    <link rel="stylesheet" href="./assets/editor.css">
 </head>
-<body class="bg-sand text-earth font-sans antialiased grain-overlay">
-    <header class="border-b border-earth/15 bg-sand/90">
+<body class="studio-page bg-sand text-earth font-sans antialiased">
+    <header class="studio-header border-b border-earth/15 bg-sand/90">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
             <a href="/blog/" class="flex items-center">
                 <img src="./assets/logo-atmanara.png" alt="Atma Nara" width="280" height="125" class="h-10 w-auto">
             </a>
-            <span class="text-xs uppercase tracking-widest text-clay">Studio jurnal · tidak diindeks Google</span>
+            <a href="/blog" class="studio-back">← Kembali ke jurnal</a>
         </div>
     </header>
 
-    <main class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-12 gap-10">
-        <section class="lg:col-span-5 space-y-5">
-            <h1 class="font-serif text-3xl text-forest">Tulis artikel baru</h1>
-            <p class="text-sm text-earth/80 font-light">Masuk dengan akun editor Supabase untuk menyimpan tulisan. Karena jurnal dipublikasikan sebagai situs statis, unduh HTML artikel lalu commit ke folder blog/ sebelum deploy.</p>
-            <div id="auth-panel" class="bg-sandDark/50 rounded-2xl p-5 space-y-3">
-                <h2 class="font-serif text-xl text-forest">Masuk editor</h2>
+    <div id="dashboard" class="studio-dashboard max-w-7xl mx-auto px-6 py-10"><div class="studio-dashboard-head"><div><p class="studio-eyebrow">Dashboard editor</p><h1 class="font-serif text-3xl text-forest">Ruang tulisan</h1><p>Kelola artikel, tanggal terbit, dan pembacaan di satu tempat.</p></div><button id="new-post" type="button">+ Tulis artikel</button></div><div class="studio-stats"><div><strong id="stat-total">—</strong><span>Total tulisan</span></div><div><strong id="stat-published">—</strong><span>Terbit</span></div><div><strong id="stat-views">—</strong><span>Pembacaan tercatat</span></div></div><div class="studio-list-head"><h2>Daftar tulisan</h2><button id="refresh-posts" type="button">Muat ulang</button></div><div id="post-list" role="status">Memuat tulisan…</div></div>
+    <main id="editor-workspace" class="studio-layout hidden max-w-7xl mx-auto px-6 py-10 lg:py-14 grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <section class="studio-editor lg:col-span-6 space-y-5">
+            <div class="studio-intro"><button id="back-dashboard" type="button" class="studio-back">← Daftar tulisan</button><p class="studio-eyebrow">Ruang kerja editor</p><h1 class="font-serif text-3xl sm:text-4xl text-forest">Tulis dengan tenang.</h1><p>Susun cerita, lihat hasilnya, lalu siapkan untuk terbit.</p><a class="studio-preview-link" href="#pratinjau">Lihat pratinjau ↓</a></div>
+            
+            <div id="auth-panel" class="studio-account bg-sandDark/50 rounded-2xl p-5 space-y-3">
+                <h2 class="font-serif text-lg text-forest">Akun editor</h2>
                 <input id="email" type="email" autocomplete="username" required placeholder="Email" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm">
                 <input id="password" type="password" autocomplete="current-password" required placeholder="Kata sandi" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm">
                 <button id="login" type="button" class="bg-forest text-sand px-5 py-3 rounded-2xl text-sm">Masuk</button>
@@ -62,7 +67,7 @@
                 <p id="status" role="status" class="text-sm text-earth/80"></p>
             </div>
 
-            <form id="editor" class="space-y-4">
+            <form id="editor" class="studio-form space-y-4 hidden">
                 <div>
                     <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="title">Judul *</label>
                     <input id="title" required class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm" placeholder="Contoh: Belajar diam tanpa lari dari hidup">
@@ -71,7 +76,7 @@
                     <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="slug">Alamat URL (slug)</label>
                     <input id="slug" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm" placeholder="otomatis dari judul">
                 </div>
-                <div class="grid grid-cols-2 gap-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                         <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="author">Penulis</label>
                         <select id="author" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm">
@@ -99,19 +104,19 @@
                 </div>
                 <div>
                     <label class="block text-xs font-semibold uppercase tracking-wider mb-2" for="body">Isi tulisan *</label>
-                    <textarea id="body" required rows="14" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm font-mono leading-relaxed" placeholder="## Judul bagian&#10;Paragraf biasa. **Tebal**.&#10;&#10;- Poin satu&#10;- Poin dua&#10;&#10;&gt; Kutipan&#10;&#10;[Teks tautan](/#kontak)"></textarea>
-                    <p class="text-xs text-earth/50 mt-2">Gunakan ## untuk subjudul, - untuk daftar, &gt; untuk kutipan, **tebal**, dan [teks](/tautan).</p>
+                    <div class="studio-toolbar" role="toolbar" aria-label="Format tulisan"><button type="button" data-command="bold" title="Tebal"><strong>B</strong></button><button type="button" data-block="h2">H2</button><button type="button" data-block="h3">H3</button><button type="button" data-command="insertUnorderedList" title="Daftar">☷</button><button type="button" data-block="blockquote" title="Kutipan">❝</button><button type="button" id="add-link">Tautan</button></div><div id="visual-body" class="studio-visual" contenteditable="true" role="textbox" aria-label="Isi tulisan" aria-multiline="true" data-placeholder="Mulai menulis di sini…"></div><textarea id="body" rows="20" class="w-full bg-white px-4 py-3 rounded-2xl border border-earth/20 text-sm font-mono leading-relaxed" placeholder="## Judul bagian&#10;Paragraf biasa. **Tebal**.&#10;&#10;- Poin satu&#10;- Poin dua&#10;&#10;&gt; Kutipan&#10;&#10;[Teks tautan](/#kontak)"></textarea>
+                    <p class="text-xs text-earth/60 mt-2">Tulis langsung di area editor, lalu gunakan tombol format di atas. <span id="word-count" aria-live="polite">0 kata</span></p>
                 </div>
-                <div class="flex flex-col sm:flex-row gap-3">
-                    <button type="submit" class="flex-1 bg-forest text-sand py-3 rounded-2xl text-sm font-medium">Simpan ke Supabase</button>
+                <div><label class="studio-publish"><input id="published" type="checkbox" checked> Terbitkan artikel saat disimpan</label></div><div class="studio-actions flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 bg-forest text-sand py-3 rounded-2xl text-sm font-medium">Simpan artikel</button>
                     <button type="button" id="copy-json" class="flex-1 bg-sandDark text-forest py-3 rounded-2xl text-sm font-medium">Salin data JSON</button>
                     <button type="button" id="download-html" class="flex-1 bg-sandDark text-forest py-3 rounded-2xl text-sm font-medium">Unduh HTML artikel</button>
                 </div>
             </form>
         </section>
 
-        <section class="lg:col-span-7 space-y-6">
-            <div class="bg-white rounded-3xl border border-earth/15 p-8 min-h-[420px]">
+        <section id="pratinjau" class="studio-preview lg:col-span-6 space-y-6">
+            <div class="studio-paper bg-white rounded-3xl border border-earth/15 p-8 min-h-[420px]"><p class="studio-preview-label">Pratinjau artikel</p>
                 <p class="text-xs uppercase tracking-widest text-clay" id="preview-category">Retret</p>
                 <h2 class="font-serif text-3xl text-forest mt-2 mb-3" id="preview-title">Judul akan muncul di sini</h2>
                 <p class="text-earth/70 font-light mb-6" id="preview-excerpt">Ringkasan meta description.</p>
@@ -151,7 +156,8 @@
         const logoutButton = document.getElementById("logout");
         const setSessionUi = (session) => {
             const isEditor = session?.user?.app_metadata?.role === "editor";
-            document.getElementById("editor").classList.toggle("hidden", !isEditor);
+            document.getElementById("dashboard").classList.toggle("hidden", !isEditor);
+            if (!isEditor) document.getElementById("editor-workspace").classList.add("hidden");
             document.getElementById("preview-body").closest(".bg-white").classList.toggle("hidden", !isEditor);
             logoutButton.classList.toggle("hidden", !session);
             loginButton.classList.toggle("hidden", !!session);
@@ -163,7 +169,7 @@
             const { error } = await supabase.auth.signInWithPassword({ email: document.getElementById("email").value, password: document.getElementById("password").value });
             status.textContent = error ? error.message : "Berhasil masuk.";
         });
-        logoutButton.addEventListener("click", async () => { await supabase.auth.signOut(); });
+        logoutButton.addEventListener("click", async () => { await supabase.auth.signOut(); await fetch('/tulis/session', { method: 'DELETE' }); window.location.assign('/masuk'); });
         supabase.auth.onAuthStateChange((_event, session) => setSessionUi(session));
         supabase.auth.getSession().then(({ data }) => setSessionUi(data.session));
 
@@ -208,6 +214,7 @@ Lanjutkan dengan tautan ke program, misalnya [konsultasi jadwal](/#kontak).`;
             document.getElementById("preview-excerpt").textContent = data.excerpt || "Ringkasan meta description.";
             document.getElementById("preview-body").innerHTML = markdownToHtml(data.body || "");
             document.getElementById("excerpt-count").textContent = (data.excerpt || "").length;
+            document.getElementById("word-count").textContent = `${(data.body.trim().match(/\S+/g) || []).length} kata`;
             if (!slug.value && data.title) slug.placeholder = slugify(data.title);
             document.getElementById("card-html").value = cardHtml(data);
         }
@@ -220,10 +227,11 @@ Lanjutkan dengan tautan ke program, misalnya [konsultasi jadwal](/#kontak).`;
         document.getElementById("editor").addEventListener("submit", async (e) => {
             e.preventDefault();
             const data = payload();
-            if (!data.title || !data.excerpt || !data.body) return;
+            if (!data.title || !data.excerpt || !data.body) { status.textContent = "Lengkapi judul, ringkasan, dan isi tulisan."; visual.focus(); return; }
             const { data: auth } = await supabase.auth.getUser();
             if (!auth.user || auth.user.app_metadata?.role !== "editor") { status.textContent = "Silakan masuk dengan akun editor."; return; }
-            const { error } = await supabase.from("posts").upsert({ ...data, read_time: "5 menit", published: true, updated_at: new Date().toISOString() }, { onConflict: "slug" });
+            const { error } = await supabase.from("posts").upsert({ ...data, read_time: "5 menit", published: document.getElementById("published").checked, updated_at: new Date().toISOString() }, { onConflict: "slug" });
+            if (!error) loadPosts();
             status.textContent = error ? `Gagal menyimpan: ${error.message}` : "Tulisan berhasil disimpan ke Supabase.";
         });
 
@@ -262,5 +270,6 @@ Lanjutkan dengan tautan ke program, misalnya [konsultasi jadwal](/#kontak).`;
             setTimeout(() => { document.getElementById("copy-card").textContent = "Salin kartu HTML"; }, 2000);
         });
     </script>
+    <script src="./assets/editor-dashboard.js"></script>
 </body>
 </html>

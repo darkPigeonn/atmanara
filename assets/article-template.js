@@ -111,20 +111,26 @@ function generateArticleHtml(data) {
     <meta name="author" content="${escapeHtml(author)}">
     <link rel="canonical" href="${url}">
     <link rel="alternate" type="application/rss+xml" title="Jurnal Atmanara" href="https://atmanara.id/feed.xml">
-    <link rel="icon" href="../assets/logo-mark.png" type="image/png">
-    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+    <link rel="icon" type="image/png" href="/assets/atmanara.PNG">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="id_ID">
     <meta property="og:site_name" content="Atmanara">
     <meta property="og:title" content="${escapeHtml(title)}">
     <meta property="og:description" content="${escapeHtml(excerpt)}">
     <meta property="og:url" content="${url}">
+    <meta property="og:image" content="https://atmanara.id/assets/atmanara.PNG">
+    <meta property="og:image:alt" content="Logo Atmanara">
     <meta property="article:published_time" content="${iso}">
     <meta property="article:author" content="${escapeHtml(author)}">
     <meta property="article:section" content="${escapeHtml(category)}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${escapeHtml(title)}">
     <meta name="twitter:description" content="${escapeHtml(excerpt)}">
+    <meta name="twitter:image" content="https://atmanara.id/assets/atmanara.PNG">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -138,8 +144,10 @@ function generateArticleHtml(data) {
       "publisher": {
         "@type": "Organization",
         "name": "Atmanara",
-        "url": "https://atmanara.id/"
+        "url": "https://atmanara.id/",
+        "logo": {"@type": "ImageObject", "url": "https://atmanara.id/assets/atmanara.PNG"}
       },
+      "image": "https://atmanara.id/assets/atmanara.PNG",
       "mainEntityOfPage": {"@type": "WebPage", "@id": "${url}"},
       "articleSection": ${JSON.stringify(category)}
     }
@@ -232,6 +240,7 @@ ${body}
         </div>
     </footer>
     <script src="../assets/site.js"></script>
+    <script src="../assets/post-read.js" defer></script>
 </body>
 </html>`;
 }

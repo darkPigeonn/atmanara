@@ -298,6 +298,60 @@ body {
   text-shadow: 0 1px 12px rgba(8, 28, 48, 0.45);
 }
 
+.insight-panel {
+  background: linear-gradient(160deg, #185484 0%, #309CC0 58%, #30B448 140%);
+  color: #F3F8FB;
+  border-radius: 2rem;
+  padding: 2.25rem 2rem;
+  min-height: 280px;
+  box-shadow: 0 24px 50px rgba(24, 84, 132, 0.22);
+}
+.insight-stat {
+  font-family: Lora, serif;
+  font-size: clamp(4.5rem, 8vw, 6.5rem);
+  line-height: 0.9;
+  color: #F3F8FB;
+  margin-top: 0.75rem;
+}
+.insight-stat span {
+  color: #5EC4DC;
+}
+.nilai-card {
+  border-radius: 1.5rem;
+  border: 1px solid rgba(47, 78, 104, 0.12);
+  background: rgba(228, 240, 246, 0.45);
+  padding: 1.35rem 1.2rem;
+  min-height: 11.5rem;
+}
+.nilai-card span {
+  font-family: Lora, serif;
+  color: #309CC0;
+  font-size: 0.85rem;
+}
+.nilai-card h3 {
+  font-family: Lora, serif;
+  color: #185484;
+  font-size: 1.2rem;
+  margin: 0.55rem 0 0.45rem;
+}
+.nilai-card p {
+  font-size: 0.82rem;
+  font-weight: 300;
+  line-height: 1.65;
+  color: rgba(47, 78, 104, 0.75);
+}
+.eco-panel {
+  background: #185484;
+  color: #F3F8FB;
+  border-radius: 2rem;
+  padding: 2rem 1.75rem;
+}
+.eco-panel-light {
+  background: #E4F0F6;
+  color: #2F4E68;
+  border: 1px solid rgba(47, 78, 104, 0.1);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .reveal,
   .reveal-stagger > * {
@@ -314,3 +368,7 @@ body {
     transition: none;
   }
 }
+
+/* Keyboard navigation and legible gallery imagery. */
+:where(a, button, input, select, textarea, summary):focus-visible { outline: 3px solid #185484; outline-offset: 3px; }
+#galeri figure img { object-position: center; }
