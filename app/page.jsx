@@ -104,10 +104,10 @@ function buildFeaturedSectionHtml(result) {
     ? `<div class="cms-rendered-section">${result.renderedHtml}</div>`
     : buildFallbackCardsHtml(result.data);
 
-  return `<section id="jurnal" class="py-28 border-t border-earth/15">
+  return `<section id="jurnal" class="py-24 border-b border-earth/15 bg-sand">
         <div class="max-w-7xl mx-auto px-6 lg:px-12">
-            <div class="reveal is-in flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
-                <div class="max-w-2xl space-y-4">
+            <div class="reveal is-in flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+                <div class="max-w-2xl space-y-3">
                     <span class="text-xs font-semibold tracking-widest uppercase text-clay block">Jurnal Atmanara</span>
                     <h2 class="font-serif text-3xl sm:text-4xl text-forest">Berita &amp; Artikel Pilihan</h2>
                     <p class="text-earth/80 font-light">Bacaan lembut tentang retret hening, jeda kerja, dan cara merawat ruang aman bersama Atmanara.</p>
@@ -124,10 +124,6 @@ function buildFeaturedSectionHtml(result) {
                     <span aria-hidden="true">&rarr;</span>
                 </a>
             </div>
-            <div class="chapter-cue">
-                <p>Kata-kata selesai. Berikutnya, yang hanya bisa dirasakan: suasana.</p>
-                <a href="#faq">Baca pertanyaan umum <i class="fa-solid fa-arrow-down ml-1"></i></a>
-            </div>
         </div>
     </section>`;
 }
@@ -137,7 +133,10 @@ export default async function Home() {
   const body = html.match(/<body[^>]*>([\s\S]*?)<\/body>/i)?.[1] || '';
   let content = body
     .replace(/<script[^>]*src=["']\.\/assets\/site\.js[^>]*><\/script>/i, '')
-    .replace(/href="\/blog\/"/g, 'href="/blog"');
+    .replace(/href="\/blog\/"/g, 'href="/blog"')
+    // Always remove the old lower #jurnal section and update the #fasilitator cue to point to #faq
+    .replace(/<section\s+id="jurnal"[\s\S]*?<\/section>/i, '')
+    .replace(/<a\s+href="#jurnal">Buka jurnal\s*<i class="fa-solid fa-arrow-down ml-1"><\/i><\/a>/i, '<a href="#faq">Baca pertanyaan umum <i class="fa-solid fa-arrow-down ml-1"></i></a>');
 
   let cmsResult = await getCmsPosts({ featured: true, limit: 3, basePath: '/blog' });
   const hasFeatured = cmsResult.data.length > 0 || Boolean(cmsResult.renderedHtml);
@@ -149,14 +148,20 @@ export default async function Home() {
   const hasPosts = cmsResult.data.length > 0 || Boolean(cmsResult.renderedHtml);
 
   if (hasPosts) {
-    content = content.replace(
-      /<section\s+id="jurnal"[\s\S]*?<\/section>/i,
-      buildFeaturedSectionHtml(cmsResult)
-    );
-  } else {
+    // Place Featured Berita/Artikel right after the Hero section (#beranda) so it is highlighted at the top
     content = content
-      .replace(/<section\s+id="jurnal"[\s\S]*?<\/section>/i, '')
-      .replace(/<a\s+href="#jurnal"[^>]*><\/a>\s*/i, '');
+      .replace(
+        /<section\s+id="peta-perjalanan"/i,
+        `${buildFeaturedSectionHtml(cmsResult)}\n\n    <section id="peta-perjalanan"`
+      )
+      // Reorder the #jurnal scroll-dot right after #beranda to match the new section order
+      .replace(/<a\s+href="#jurnal"[^>]*><\/a>\s*/i, '')
+      .replace(
+        /(<a\s+href="#beranda"[^>]*><\/a>)/i,
+        '$1\n        <a href="#jurnal" data-section="jurnal" title="Berita & Artikel"></a>'
+      );
+  } else {
+    content = content.replace(/<a\s+href="#jurnal"[^>]*><\/a>\s*/i, '');
   }
 
   return (
